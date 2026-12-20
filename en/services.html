@@ -116,6 +116,9 @@
     .burger{display:block}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  /* Textlinks immer violett */
+  section p a:not(.btn):not(.more),section li a:not(.btn):not(.more),section figcaption a:not(.btn):not(.more),section td a:not(.btn):not(.more){color:var(--signal);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+  section p a:not(.btn):not(.more):hover,section li a:not(.btn):not(.more):hover,section figcaption a:not(.btn):not(.more):hover,section td a:not(.btn):not(.more):hover{color:var(--ink)}
 </style>
 </head>
 <body>
