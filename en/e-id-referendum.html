@@ -20,9 +20,24 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://biankastettler.ch/bilder/og-image.jpg">
 <link rel="icon" href="../bilder/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../fonts/anton-latin-75f46c.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/archivo-latin-2a392e.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/anton-latin-ext-1d324d.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/anton-latin-75f46c.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-ext-20bddc.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-2a392e.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-ext-20bddc.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-2a392e.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-ext-20bddc.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-2a392e.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-ext-20bddc.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url(../fonts/archivo-latin-2a392e.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/ibm-plex-mono-latin-ext-95db3d.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/ibm-plex-mono-latin-171e02.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/ibm-plex-mono-latin-ext-ed3e8f.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/ibm-plex-mono-latin-db14f4.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
 <style>
   :root{--paper:#F6F5F2;--ink:#161310;--signal:#A100F5;--signal-dark:#7C00C8;--signal-bright:#C24DFF;--grad:linear-gradient(120deg,#8300FF,#DD00FF);--line:rgba(22,19,16,.14);--mono:'IBM Plex Mono',monospace}
   *{margin:0;padding:0;box-sizing:border-box}
@@ -30,7 +45,7 @@
   body{background:var(--paper);color:var(--ink);font-family:'Archivo',sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
   ::selection{background:var(--signal);color:#fff}
   a{color:inherit;text-decoration:none}
-  img{max-width:100%;display:block}
+  img{max-width:100%;height:auto;display:block}
   .display{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1}
   .label{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
   .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
@@ -112,12 +127,13 @@
   section p a:not(.btn):not(.more),section li a:not(.btn):not(.more),section figcaption a:not(.btn):not(.more),section td a:not(.btn):not(.more){color:var(--signal);text-decoration:underline;text-underline-offset:3px;font-weight:600}
   section p a:not(.btn):not(.more):hover,section li a:not(.btn):not(.more):hover,section figcaption a:not(.btn):not(.more):hover,section td a:not(.btn):not(.more):hover{color:var(--ink)}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://biankastettler.ch/en/"}, {"@type": "ListItem", "position": 2, "name": "E-ID Referendum", "item": "https://biankastettler.ch/en/e-id-referendum.html"}]}</script>
 </head>
 <body>
 <header>
   <div class="nav">
     <a class="nav-logo" href="index.html" aria-label="Bianka Stettler — Home">
-      <img src="../bilder/logo-farbig.png" alt="Bianka Stettler — Laut. Stark. Lautstark.">
+      <img src="../bilder/logo-farbig.png" alt="Bianka Stettler — Laut. Stark. Lautstark." width="900" height="224">
     </a>
     <button class="burger" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
       <span></span><span></span><span></span>
@@ -186,10 +202,10 @@
       <li>Organisation and coordination of signature collections, including providing and managing the materials</li>
       <li>Building and maintaining networks and recruiting partners for the campaign committee</li>
     </ul>
-    <div class="figure"><img src="../bilder/eid-kampagne.jpg" alt="Collecting signatures for the E-ID referendum in Bern" loading="lazy"><figcaption>Collecting signatures in Bern</figcaption></div>
+    <div class="figure"><img src="../bilder/eid-kampagne.jpg" alt="Collecting signatures for the E-ID referendum in Bern" loading="lazy" width="1200" height="1181" decoding="async"><figcaption>Collecting signatures in Bern</figcaption></div>
     <h3 class="sub">Web Management & Editorial</h3>
     <p>Concept, build and ongoing management of <strong>eid-nein-danke.ch</strong> and <strong>freiheitskalender.ch</strong>, plus editorial responsibility, management and optimisation for <strong>verfassungsfreunde.ch</strong> and <strong>kamingespraeche.ch</strong>.</p>
-    <div class="figure"><img src="../bilder/eid-website.jpg" alt="Campaign website eid-nein-danke.ch" loading="lazy"><figcaption>The campaign website eid-nein-danke.ch — the referendum qualified with 55,344 valid signatures</figcaption></div>
+    <div class="figure"><img src="../bilder/eid-website.jpg" alt="Campaign website eid-nein-danke.ch" loading="lazy" width="1200" height="736" decoding="async"><figcaption>The campaign website eid-nein-danke.ch — the referendum qualified with 55,344 valid signatures</figcaption></div>
   </div>
 </section>
 <section class="bordered">
@@ -197,7 +213,7 @@
     <span class="sec-label label">Reach & Results</span>
     <h2 class="display">Record result: 27,000 signatures.</h2>
     <p>As social media manager and campaign lead, I significantly increased digital reach and actively mobilised the community. The campaign contributed decisively to the record result — <strong>Freunde der Verfassung collected the most signatures of all committees (27K)</strong>. The results are documented in the X Analytics of the official account @FdVerfassung (Nov 2024 – April 2025).</p>
-    <div class="figure"><img src="../bilder/eid-analytics.jpg" alt="X Analytics with over 219,000 impressions" loading="lazy"><figcaption>X Analytics @FdVerfassung: 219K impressions, 23.7K profile visits</figcaption></div>
+    <div class="figure"><img src="../bilder/eid-analytics.jpg" alt="X Analytics with over 219,000 impressions" loading="lazy" width="1200" height="904" decoding="async"><figcaption>X Analytics @FdVerfassung: 219K impressions, 23.7K profile visits</figcaption></div>
     <h3 class="sub">Further successes</h3>
     <ul>
       <li>Content with reach: posts with up to 75,000 views</li>
@@ -208,8 +224,8 @@
     <h3 class="sub">Guerrilla actions in Bern & the surrounding area</h3>
     <p>Volunteer support for the E-ID NO campaign by MASS-VOLL! with creative guerrilla actions in public spaces.</p>
     <div class="gallery">
-      <figure class="figure"><img src="../bilder/eid-guerilla.jpg" alt="E-ID poster action at night" loading="lazy"><figcaption>Guerrilla poster action</figcaption></figure>
-      <figure class="figure"><img src="../bilder/bern-kampagne.jpg" alt="Campaign: Bern fights back" loading="lazy"><figcaption>Bern fights back: NO to the E-ID</figcaption></figure>
+      <figure class="figure"><img src="../bilder/eid-guerilla.jpg" alt="E-ID poster action at night" loading="lazy" width="1000" height="1735" decoding="async"><figcaption>Guerrilla poster action</figcaption></figure>
+      <figure class="figure"><img src="../bilder/bern-kampagne.jpg" alt="Campaign: Bern fights back" loading="lazy" width="1200" height="1254" decoding="async"><figcaption>Bern fights back: NO to the E-ID</figcaption></figure>
     </div>
   </div>
 </section>
@@ -217,7 +233,7 @@
   <div class="wrap prose">
     <span class="sec-label label">The Vote · 28 Sept 2025</span>
     <h2 class="display">The narrow Yes: a political thriller finale.</h2>
-    <div class="figure"><img src="../bilder/eid-abstimmungskarte.jpg" alt="Results map of the E-ID Act vote of 28 September 2025" loading="lazy"><figcaption>Vote result 28 Sept 2025: 50.39% Yes / 49.61% No</figcaption></div>
+    <div class="figure"><img src="../bilder/eid-abstimmungskarte.jpg" alt="Results map of the E-ID Act vote of 28 September 2025" loading="lazy" width="1200" height="1333" decoding="async"><figcaption>Vote result 28 Sept 2025: 50.39% Yes / 49.61% No</figcaption></div>
     <p>The federal vote of <strong>28 September 2025</strong> on the E-ID Act ended extremely close: with <strong>50.39% Yes</strong> against <strong>49.61% No</strong>, the act was adopted by a razor-thin margin. Notable was the strong urban support in cities such as Zurich, Basel and Lausanne, while rural regions mostly voted against it. Shortly after the count, more and more voices pointed to irregularities, massive advertising influence and possible violations of the freedom to vote. The result divided the country — and became the starting point for a legal and political reckoning of a kind Switzerland had not seen in years.</p>
     <h3 class="sub">E-ID under influence: research uncovers entanglements</h3>
     <p>My investigative research uncovers extensive irregularities and possible corrupt practices in the funding of the E-ID YES camp. These revelations made headlines in leading Swiss media. In the course of these developments, the MASS-VOLL! movement added a significant new fact (novum) to its already filed voting-rights appeal against Swisscom. At the same time, several parties and I personally filed a separate, comprehensive voting-rights appeal. My appeal focuses on:</p>
@@ -302,7 +318,7 @@
   <div class="foot-wrap">
     <div class="foot-grid">
       <div class="foot-col foot-logo">
-        <img src="../bilder/logo-weiss.png" alt="Bianka Stettler — Laut. Stark. Lautstark.">
+        <img src="../bilder/logo-weiss.png" alt="Bianka Stettler — Laut. Stark. Lautstark." width="900" height="224">
         <p>Lautstark Media, Bianka Stettler<br>Unterer Strassackerweg 11, 3067 Boll, Switzerland</p>
         <a href="https://lautstarkmedia.ch/">Agency: lautstarkmedia.ch →</a>
         <a href="tel:+41799362300">+41 79 936 23 00</a>
